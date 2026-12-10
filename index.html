@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>부산법원종합청사 5층 도시소생태계(옥상) 조성사업</title>
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/cinema.css" />
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/vendor/three/three.module.min.js",
+      "three/addons/": "./assets/vendor/three/"
+    }
+  }
+  </script>
+  <script src="./assets/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <!-- Full-bleed Unified 3D World -->
+  <canvas id="stage-3d" aria-label="부산법원 5층 옥상정원 3D 모델"></canvas>
+
+  <!-- Refined Architectural Callout Lines -->
+  <svg id="pin-svg" aria-hidden="true"></svg>
+
+  <!-- Preload Curtain -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <div class="loader-title">해들마당</div>
+      <div class="loader-bar"><div id="loader-fill" class="loader-fill"></div></div>
+      <div id="loader-label" class="loader-label">3D 공간 모델 준비 중</div>
+    </div>
+  </div>
+
+  <!-- Front-Half Editorial Veil -->
+  <section id="editorial-veil" class="editorial-veil" aria-live="polite"></section>
+
+  <!-- Large Projector-Grade Bare Editorial Caption -->
+  <aside id="caption-layer" class="caption-layer is-hidden" aria-live="polite">
+    <div id="cap-meta" class="cap-meta"></div>
+    <h1 id="cap-title" class="cap-title"></h1>
+    <p id="cap-desc" class="cap-desc"></p>
+    <div id="cap-fact" class="cap-fact is-empty"></div>
+  </aside>
+
+  <!-- Refined Solar Time Countdown Readout (Middle-Left, WP05 ONLY) -->
+  <aside id="solar-hud" class="solar-hud is-hidden" aria-live="polite">
+    <div class="solar-label">SOLAR TIME · BUSAN</div>
+    <div id="solar-clock" class="solar-clock">09:00</div>
+    <div class="solar-rail">
+      <div id="solar-fill" class="solar-fill"></div>
+      <div id="solar-dot" class="solar-dot"></div>
+    </div>
+    <div class="solar-ticks">
+      <span>09:00</span>
+      <span>13:00</span>
+      <span>17:00</span>
+    </div>
+  </aside>
+
+  <!-- Large Frameless Right-Side Site Evidence Photo Column -->
+  <aside id="photo-strip" class="photo-strip is-hidden" aria-label="현장 비교 사진"></aside>
+
+  <!-- Serene Blurred Ending Screen ("감사합니다") -->
+  <section id="ending-veil" class="ending-veil is-hidden" aria-live="polite">
+    <div class="ending-inner">
+      <h1 class="ending-title">감사합니다</h1>
+      <p class="ending-sub">부산법원종합청사 5층 도시소생태계 해들마당 · 조경시공학 현장 추적 발표</p>
+    </div>
+  </section>
+
+  <!-- Whisper Page Counter ONLY (Arrow buttons hidden; full keyboard ←/→/Space + wheel active!) -->
+  <div id="nav-index" class="nav-index-only" aria-label="현재 장면">01 / 28</div>
+
+  <!-- Silent Presenter Hotkey Toast -->
+  <div id="mode-toast" class="mode-toast" aria-live="polite"></div>
+
+  <!-- Fullscreen Photo Lightbox -->
+  <div id="lightbox" class="lightbox is-hidden" role="dialog" aria-modal="true" aria-label="현장 사진 확대">
+    <button id="lb-close" class="lb-close" type="button" aria-label="닫기">×</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+  </div>
+
+  <script type="module" src="./js/deck.js"></script>
+</body>
+</html>

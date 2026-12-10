@@ -1,0 +1,499 @@
+{
+  "project": "해들마당",
+  "waypoints": [
+    {
+      "id": "COVER",
+      "type": "editorial",
+      "frontKind": "COVER",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "title": "부산법원종합청사 5층 도시소생태계(옥상) 조성사업",
+      "authors": "202346140 유준형  ·  202246134 조호준",
+      "bgImage": "./assets/photos_verified/p00_completion_2016.jpg"
+    },
+    {
+      "id": "TOC",
+      "type": "editorial",
+      "frontKind": "TOC",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 }
+    },
+    {
+      "id": "F1",
+      "type": "editorial",
+      "frontKind": "F1",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "공사 정보 및 배경 · 2015.12 설계 · 2016 준공 · 2026 현장 추적",
+      "title": "건축물 5층 인공지반 위에 조성된 도시소생태계 옥상녹화",
+      "subtitle": "설계·준공 내역서(엑셀 14개 시트 · 118 vs 114품목)와 특별시방서 3대 핵심 조건 요약"
+    },
+    {
+      "id": "F2",
+      "type": "editorial",
+      "frontKind": "F2",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "원가내역서 (설계예산) · [원가계산서(전체)] · 갑지.hwp · [단가]",
+      "title": "설계 총공사비 7.32억 원 = 도급예정액(73.4%) + 관급자재비(26.6%)",
+      "docs": [
+        { "src": "./assets/front_docs/doc_s05_cost.png", "label": "원본 발췌 · 공사원가계산서(전체) · 설계예산서 갑지 · 단가비교표", "cap": "설계 공사원가계산서(전체) · 설계예산서 표지(갑지) · 단가비교표 원본" }
+      ]
+    },
+    {
+      "id": "F3",
+      "type": "editorial",
+      "frontKind": "F3",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "준공내역서 소개 · [준공내역서] · 엑셀 14개 시트 · 시방서 1.4",
+      "title": "설계내역서(118품목)에서 준공내역서(114품목)로 바뀌는 원리",
+      "docs": [
+        { "src": "./assets/front_docs/doc_s08_asbuilt.png", "label": "원본 발췌 · 준공내역서 · 0.875 낙찰률 헤더 · 14개 시트 탭 · 시방서 1.4", "cap": "준공내역서 원본 · 낙찰률 0.87500 헤더 · 엑셀 14개 시트 구성 · 시방서 1.4 시공계획의 변경" }
+      ]
+    },
+    {
+      "id": "F4",
+      "type": "editorial",
+      "frontKind": "F4",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "준공원가내역서 · [원가계산서(전체)] vs [원가계산서(준공)]",
+      "title": "최종 총공사비 6.57억 원 확정 — 도급액 7,578만 원 감액(-14.1%)",
+      "docs": [
+        { "src": "./assets/front_docs/doc_s11_asbuilt_cost.png", "label": "원본 발췌 · 준공 공사원가계산서 & 준공 총괄내역서", "cap": "준공 공사원가계산서(656,599,000원) 및 준공 총괄내역서 원본" }
+      ]
+    },
+    {
+      "id": "F5",
+      "type": "editorial",
+      "frontKind": "F5",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "순공사비 · 직접공사비 · [총괄내역서(설계·준공)] · [일위대가] · [노임]",
+      "title": "현장 직접 투입비 분석 — 식재기반조성공사(40.4%)가 최대 핵심 공종",
+      "docs": [
+        { "src": "./assets/front_docs/doc_s14_direct_cost.png", "label": "원본 발췌 · 설계/준공 총괄내역서 · 일위대가목록 · 노임단가표", "cap": "설계·준공 총괄내역서 대조, 일위대가목록 및 시중노임단가표 원본" }
+      ]
+    },
+    {
+      "id": "F6",
+      "type": "editorial",
+      "frontKind": "F6",
+      "showSatellite": true,
+      "showMacro": true,
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.0, "arc": 0.0 },
+      "meta": "계산내역 잘 보기 · [내역서] vs [준공내역서] vs [신규수목일위대가 제129호표]",
+      "title": "총괄표 뒤의 진실 — 118 vs 114품목 대조로 찾은 4대 결정적 변경",
+      "docs": [
+        { "src": "./assets/front_docs/doc_s18_diff_del.png", "label": "원본 발췌 ①·② · 잔디분리막(63m)·지중지주(6조) 삭제 & 수목지주대 물가표", "cap": "잔디분리막 63m·내풍압 지중지주 6조 삭제 대조표 및 물가정보 356쪽 수목지주대 단가표" },
+        { "src": "./assets/front_docs/doc_s21_diff_add.png", "label": "원본 발췌 ③·④ · 맥문동 제129호표·물가표(342쪽) & 조류호텔 정산표", "cap": "맥문동 2,300본 신설 제129호표·지피식물 단가표 및 조류호텔 2기(175만 원) 정산 내역 원본" }
+      ]
+    },
+    {
+      "id": "WP01",
+      "type": "stage3d",
+      "showSatellite": true,
+      "showMacro": true,
+      "captionPos": "bottom",
+      "viewShiftX": 0.0,
+      "viewShiftY": 0.0,
+      "meta": "L00-01 · 연제구 위성 현황 (90° 수직)",
+      "title": "도심 고밀 블록 속 대상지 광역 위치",
+      "desc": "동해선 거제·교대역, 부산교대, 온천천 생태축 사이에 위치한 부산법원종합청사 5층 옥상정원입니다.",
+      "fact": "부산시 연제구 법원로 31 · 도심 소생물 서식 거점 확보 목적",
+      "factTone": "teal",
+      "camera": { "pos": [-48, 830, 18], "target": [-40, -18, 8], "duration": 1.1, "arc": 0.0 },
+      "pins": [
+        { "worldPos": [-58, 0, -45], "label": "부산법원종합청사 부지", "sub": "연제구 법원로 31", "side": "left", "diag": 44, "shelf": 26 },
+        { "worldPos": [-31, 0, -29], "label": "5층 옥상정원 해들마당", "sub": "대상지 · 1,895㎡", "accent": "teal", "side": "right", "diag": 48, "shelf": 28 }
+      ]
+    },
+    {
+      "id": "WP02",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": true,
+      "captionPos": "bottom",
+      "viewShiftX": 0.0,
+      "viewShiftY": 0.04,
+      "meta": "L00-01 · 광역 3D 도시 매스 전환",
+      "title": "17층 법원 청사 5층 중정에 자리한 해들마당",
+      "desc": "위성사진 아래의 도시 블록과 17층 본관·신관 매스 위로 실제 5층 옥상정원 대상지가 드러납니다.",
+      "fact": "북서·서남측 고층 청사가 중정을 둘러싸고 동남쪽으로 열린 옥상 구조",
+      "camera": { "pos": [210, 175, 110], "target": [-6, 0, -2], "duration": 1.85, "arc": 0.4 },
+      "pins": [
+        { "worldPos": [0, 4, -2], "label": "5층 대상지 (1,895㎡)", "sub": "실제 정원 모델 정합", "side": "right", "diag": 48, "shelf": 28 }
+      ]
+    },
+    {
+      "id": "WP03",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "hideForPlan": true,
+      "overlay": "ov_plan_",
+      "captionPos": "bottom",
+      "viewShiftX": -0.08,
+      "viewShiftY": 0.03,
+      "meta": "L01-01 · 종합계획도 (90° 수직 조망)",
+      "title": "7개 기능 공간으로 나눈 옥상 종합 구획",
+      "desc": "상부 수목·시설을 비워 도면 구획만 표시했습니다. 진입·소담원·나비정원·암석원·그린커튼·인공습지·세덤으로 구성됩니다.",
+      "fact": "90° 수직 시점으로 건물 가림 없이 전체 공간 배치를 확인",
+      "factTone": "teal",
+      "camera": { "pos": [3, 148, 5], "target": [3, 0, -2], "duration": 1.75, "arc": 0.4 },
+      "pins": [
+        { "worldPos": [-14, 0.8, -14], "label": "진입 데크 A · 소담원", "sub": "휴게 · 소통 공간", "side": "left", "diag": 36, "shelf": 24 },
+        { "worldPos": [-5, 0.8, -6],   "label": "중앙 잔디 · 나비정원", "sub": "THK150 경량토 초지", "side": "left", "diag": 36, "shelf": 24 },
+        { "worldPos": [19, 0.8, -2],   "label": "동·남측 세덤 구역", "sub": "저하중 90kg/㎡", "side": "right", "diag": 38, "shelf": 24 },
+        { "worldPos": [8.4, 0.8, 8.0], "label": "남동측 인공습지", "sub": "270kg/㎡ · 53㎡", "accent": "teal", "side": "right", "diag": 38, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP04",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "hideForPlan": true,
+      "overlay": "ov_green_",
+      "captionPos": "bottom",
+      "viewShiftX": 0.14,
+      "viewShiftY": 0.09,
+      "meta": "L01-02 · 녹지구적도 및 하중 제한 (90° 수직)",
+      "title": "구조 허용하중에 맞춘 6개 녹지구적 분할",
+      "desc": "옥상 슬래브 하중 조건(370 · 270 · 180 · 90kg/㎡)에 따라 6개 녹지 구역과 토심을 차등 설계했습니다.",
+      "fact": "외곽 저하중 구간(90kg/㎡)에 세덤박스 593㎡, 중앙부에 경량토양 배치",
+      "factTone": "teal",
+      "photos": ["p00_completion_2016", "p00_haedeulmadang_sign"],
+      "camera": { "pos": [3, 162, 5], "target": [3, 0, -2], "duration": 1.05, "arc": 0.0 },
+      "pins": [
+        { "worldPos": [-4, 0.8, -12], "label": "녹지 1~3구역 (370·180kg/㎡)", "sub": "교목·관목·잔디", "side": "left", "diag": 36, "shelf": 24 },
+        { "worldPos": [18, 0.8, 10],  "label": "녹지 5구역 (90kg/㎡)", "sub": "594㎡ 저하중 세덤", "side": "right", "diag": 38, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP05",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "sunSweep": true,
+      "captionPos": "top",
+      "viewShiftX": -0.07,
+      "viewShiftY": -0.05,
+      "meta": "L00-04 · 일조량·음영 시뮬레이션 (1회 재생 · R키 재실행)",
+      "title": "17층 청사가 만드는 일조와 음영 대비",
+      "desc": "오전 09시부터 오후 17시까지 태양 이동에 따라 17층 청사 그림자가 중앙 잔디와 서측에 깊게 드리우고, 동측 세덤·습지는 직사광이 유지됩니다.",
+      "fact": "일조 분석을 근거로 서측 음지에는 음수·내음식물을, 동측 양지에는 세덤·양수를 구분 식재",
+      "camera": { "pos": [78, 54, 10], "target": [-2, 1.0, -4], "duration": 1.75, "arc": 0.7 },
+      "pins": [
+        { "worldPos": [-8, 1.0, -9], "label": "서측·중앙 강음영대", "sub": "청사 직사광 차단 구간", "side": "left", "diag": 44, "shelf": 26 },
+        { "worldPos": [16, 0.8, 8],  "label": "동남측 양지 구간", "sub": "세덤 · 인공습지 일조 확보", "accent": "teal", "side": "right", "diag": 42, "shelf": 26 }
+      ]
+    },
+    {
+      "id": "WP06",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L01-09 · L02-04 · L02-11 · 시설물 I (진입 데크 A · 회랑 · 소담원)",
+      "title": "진입 데크 A · 비가림회랑 · 소담원 파고라",
+      "desc": "방수층 무천공을 위해 양면 부틸테이프 위 1000×1000 강판 접착으로 소담원 파고라와 비가림회랑, 진입 데크 A를 시공했습니다.",
+      "fact": "현장 확인: 비가림회랑 칼라각관 도장 박리 및 데크 오일스테인 탈색 진행",
+      "highlightPrefixes": ["fac_deck_A", "fac_sodamwon_", "fac_corridor_", "fac_furn_tables_"],
+      "photos": ["p02_corridor_tables_deckA", "p02_sodamwon_pergola"],
+      "camera": { "pos": [44, 24, -14], "target": [-12, 1.8, -16], "duration": 1.65, "arc": 0.8 },
+      "pins": [
+        { "worldPos": [-8.0, 3.0, -26.5], "label": "소담원 파고라 A·B", "sub": "무천공 강판 접착 기초", "side": "right", "diag": 42, "shelf": 24 },
+        { "worldPos": [-18.3, 2.2, -13.0], "label": "비가림회랑 · 데크 A", "sub": "가든테이블 · 칼라각관", "side": "left", "diag": 42, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP07",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L02-09 · L02-16 · 시설물 II (그린커튼 · 데크 B · 트랠리스)",
+      "title": "그린커튼 파고라 · 데크 B · 트랠리스 8기 대조",
+      "desc": "동측 휴게 거점인 데크 B 위로 능소화 덩굴 차양을 위한 그린커튼 파고라와 트랠리스 8기를 계획했습니다.",
+      "fact": "설계·준공 반영 그린커튼 덩굴·트랠리스 8기 — 현장에서는 덩굴 전무 및 검정 플라스틱 화분 대체",
+      "highlightPrefixes": ["fac_deck_B", "fac_greencurtain_", "fac_vine_trellis_", "fac_furn_benches_"],
+      "photos": ["p02_greencurtain_no_vines", "p02_greencurtain_plastic_pots"],
+      "camera": { "pos": [42, 21, -2], "target": [10.6, 1.8, -11.3], "duration": 1.55, "arc": 0.7 },
+      "pins": [
+        { "worldPos": [10.6, 2.6, -11.3], "label": "그린커튼 · 데크 B", "sub": "덩굴 부재 · 차양 기능 상실", "side": "left", "diag": 42, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP08",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L02-16 · L02-17 · L02-21 · 시설물 III (편의 가구 · 화분 · 세정대)",
+      "title": "썬배드 · 티크 벤치 · 세정대 · 플랜터 · 암석원",
+      "desc": "동선을 따라 배치된 썬배드, M10 앙카 고정 티크 벤치, 원형 STS 세정대, 데크 플랜터 화분, 암석원·정원등 34EA 현황입니다.",
+      "fact": "주요 휴게 가구는 현존하나 목재 풍화·볼트 부식·세정대 주변 관리 공백 확인",
+      "highlightPrefixes": ["fac_furn_sunbeds_", "fac_furn_benches_", "fac_furn_water_", "fac_deck_A_planters", "species_boxwood_planters", "fac_rock_garden_", "fac_stepping_stones_", "fac_lighting_34EA_", "fac_fence_screen_", "fac_deck_C"],
+      "photos": ["p02_sunbed_deckC", "p02_washbasin"],
+      "camera": { "pos": [50, 29, -6], "target": [-2.0, 1.0, -17.0], "duration": 1.55, "arc": 0.75 },
+      "pins": [
+        { "worldPos": [2.0, 1.0, -27.3], "label": "썬배드 · 암석원 · 휀스", "sub": "북동측 휴게 공간", "side": "right", "diag": 40, "shelf": 24 },
+        { "worldPos": [-3.2, 1.1, -11.2], "label": "세정대 · 티크 벤치 · 플랜터", "sub": "Φ800 STS · M10 앙카", "side": "left", "diag": 42, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP09",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L02-12 · L02-19 · L02-20 · 시설물 IV (생태 거점 · 목재문주)",
+      "title": "곤충호텔 · 목재문주 현황과 조류호텔 2EA 누락",
+      "desc": "습지 진입 목재문주와 소생물 서식 거점인 곤충호텔은 방치·노후 상태이며, 조류호텔 2EA는 현장에 시공되지 않았습니다.",
+      "fact": "준공내역 175만 원 정산 조류호텔 2EA — 현장 전량 누락 (C키로 원안·현장 대조)",
+      "highlightPrefixes": ["fac_insect_hotel_", "fac_bird_hotels_", "fac_gate_wood", "fac_stone_piles_", "fac_wood_piles_", "diff_site_missing"],
+      "liftPrefixes": ["fac_bird_hotels_", "fac_insect_hotel_"],
+      "photos": ["p02_insect_hotel_neglect", "p02_wood_gate_overgrown"],
+      "camera": { "pos": [36, 16, 16], "target": [13.5, 1.4, 9.5], "duration": 1.65, "arc": 0.8 },
+      "pins": [
+        { "worldPos": [12.1, 2.2, 11.4], "label": "곤충호텔 1EA · 목재문주", "sub": "지붕 세덤 고사 · 덩굴 과밀", "side": "left", "diag": 40, "shelf": 24 },
+        { "worldPos": [17.8, 2.4, 8.5],  "label": "조류호텔 2EA 위치", "sub": "준공 정산 · 현장 누락", "side": "right", "diag": 40, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP10",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "bottom",
+      "viewShiftX": 0.15,
+      "viewShiftY": 0.08,
+      "meta": "L02-02 · L02-24 · 포장·데크 인플레이스 단면 분해",
+      "title": "현무암 판석과 방수 무천공 데크 적층 구조",
+      "desc": "데크 B·현무암 포장 경계에서 올라온 시공 단면 — 방수·방근 위 THK30 배수판, 부틸 스틸 기초, 판석·천연목을 적층했습니다.",
+      "fact": "현장 확인: 현무암 판석 줄눈 잔디 소실·침하 및 데크·회랑 도장 박리",
+      "factTone": "teal",
+      "activeHero": "hero_paving",
+      "explode": 0.92,
+      "photos": ["p02_basalt_flagstone_gaps", "p02_corridor_rust_peeling"],
+      "camera": { "pos": [21.8, 11.4, -0.5], "target": [7.2, 5.7, -10.5], "duration": 1.65, "arc": 0.7 },
+      "pins": [
+        { "worldPos": [7.2, 7.6, -10.5], "label": "천연목 데크 · 현무암 판석", "sub": "THK30 배수판 · 무천공 기초", "side": "left", "diag": 34, "shelf": 22 }
+      ]
+    },
+    {
+      "id": "WP11",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.14,
+      "viewShiftY": -0.05,
+      "meta": "L01-06 · L01-08 · 우배수·방수 X-Ray",
+      "title": "외곽 편중 배수 구조와 중앙부 배수 지연",
+      "desc": "점검구 12EA와 Φ130 이중배수관 400m가 외곽에만 둘러져 있어 중앙부 잔디 하부의 배수 경로가 길고 정체에 취약합니다.",
+      "fact": "설계 대비 준공 전량 삭제 — 잔디분리막 63m (경량토 세립분 유출 차단 기능 상실)",
+      "xray": true,
+      "waterFlow": true,
+      "photos": ["p03_central_lawn_dead_wide"],
+      "camera": { "pos": [72, 52, 8], "target": [-2.0, 0.5, -5.0], "duration": 1.75, "arc": 0.9 },
+      "pins": [
+        { "worldPos": [-6.3, 0.8, -7.4], "label": "중앙부 집수구 부재 구간", "sub": "배수 거리 과다 · 정체 발생", "side": "left", "diag": 44, "shelf": 26 },
+        { "worldPos": [18.0, 0.8, -4.0], "label": "외곽 점검구 12EA · Φ130 배수관", "sub": "400m 외곽 편중 배치", "accent": "teal", "side": "right", "diag": 42, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP12",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "bottom",
+      "viewShiftX": 0.14,
+      "viewShiftY": 0.13,
+      "meta": "L02-22 · 시방서 식재기반 주의사항 · 인플레이스 분해",
+      "title": "경량토 세립분이 부직포를 막는 배수 단면 메커니즘",
+      "desc": "중앙 잔디 하부에서 떠올린 배수 단면 — 경량토 세립분이 부직포 공극을 폐색해 THK20 담수형 배수판 위에 물이 고입니다.",
+      "fact": "식재기반계획도 명시: '경량토양이 배수층을 막지 않도록 주의' — 10년 차 실제 폐색·나지화",
+      "activeHero": "hero_drain",
+      "explode": 0.92,
+      "photos": ["p03_central_lawn_dead_view2", "p03_central_lawn_weed_tag"],
+      "camera": { "pos": [10.6, 10.2, 1.4], "target": [-5.4, 5.4, -7.0], "duration": 1.65, "arc": 0.7 },
+      "pins": [
+        { "worldPos": [-5.4, 7.2, -7.0], "label": "부직포 폐색 · 경량토 과습층", "sub": "THK20 배수판 · STS 점검구", "side": "left", "diag": 34, "shelf": 22 }
+      ]
+    },
+    {
+      "id": "WP13",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L01-07 · L01-08 · 식재 I (초본류 · 지피 · 잔디)",
+      "title": "초본·잔디층 현황 — 중앙 잔디 전멸과 맥문동 보식",
+      "desc": "상부 교목을 투명화해 지피·초본층만 분리했습니다. 과습과 청사 음영으로 중앙 잔디 210㎡가 전멸하고 맥문동·애기원추리만 잔존합니다.",
+      "fact": "준공 시 맥문동 2,300본(226.6만 원) 신규 추가 — 양지성 잔디의 음지 부적합을 방증",
+      "siteDiff": true,
+      "fadeTallTrees": true,
+      "highlightPrefixes": ["lawn_", "diff_site_dead_lawn", "diff_site_added_maekmundong", "species_24", "species_25", "species_26"],
+      "photos": ["p03_shade_corridor_maekmundong", "p03_daylily_survivor_tag"],
+      "camera": { "pos": [42, 27, -3], "target": [-5.0, 0.5, -7.5], "duration": 1.65, "arc": 0.8 },
+      "pins": [
+        { "worldPos": [-6.3, 0.6, -7.4], "label": "중앙 잔디 고사부 (210㎡)", "sub": "과습 + 17층 음영 복합", "side": "left", "diag": 42, "shelf": 26 },
+        { "worldPos": [-1.5, 0.6, -12.0], "label": "음지 맥문동 · 애기원추리", "sub": "준공 추가 2,300본", "side": "right", "diag": 40, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP14",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L01-07 · 식재 II (관목류 — 3,900여 주)",
+      "title": "관목층 현황 — 홍가시나무 과밀 간섭과 부분 고사",
+      "desc": "관목층만 분리했습니다. 홍가시나무 5주는 수고·부피 과밀로 강전정했고, 영산홍·화살나무·회양목은 초입·중앙부 결주가 발생했습니다.",
+      "fact": "관목층 먹이원·은신처 붕괴가 조류호텔 누락과 맞물려 조류 도래 단절에 영향",
+      "fadeTallTrees": true,
+      "highlightPrefixes": ["species_11", "species_12", "species_13", "species_14", "species_15", "species_16", "species_17", "species_18", "species_19", "species_20", "species_21", "species_22", "species_23"],
+      "photos": ["p03_shrub_dieback_mound", "p03_conifer_dieback_closeup"],
+      "camera": { "pos": [44, 23, -4], "target": [1.5, 1.3, -11.5], "duration": 1.55, "arc": 0.7 },
+      "pins": [
+        { "worldPos": [2.6, 2.2, -15.0], "label": "홍가시나무 5주", "sub": "수고·부피 과밀 · 강전정", "side": "right", "diag": 42, "shelf": 24 },
+        { "worldPos": [-3.0, 1.0, -5.0], "label": "중앙·마운딩 관목 결주", "sub": "전정·보식 관리 공백", "side": "left", "diag": 42, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP15",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L01-07 · L02-25 · L02-26 · 식재 III (교목류 — 53주)",
+      "title": "교목층 현황 — 먼나무 강전정 · 지중지주 삭제 · 10년 갱신",
+      "desc": "교목 10종 53주만 분리했습니다. 얕은 경량토(천근성) 위 과습과 풍압 우려로 먼나무는 강전정했고, 다수 교목이 10년 차 갱신 단계입니다.",
+      "fact": "설계 대비 준공 전량 삭제 — 내풍압 지중지주 6조 (180만 원) · 삼각지주목 47조 10년째 미철거",
+      "highlightPrefixes": ["species_01", "species_02", "species_03", "species_04", "species_05", "species_06", "species_07", "species_08", "species_09", "species_10", "sub_10_wind_anchors", "fac_tree_stakes_"],
+      "photos": ["p03_conifer_dieback_stakes_wide", "p03_pine_stakes_old"],
+      "camera": { "pos": [48, 25, -6], "target": [1.5, 2.2, -16.0], "duration": 1.6, "arc": 0.75 },
+      "pins": [
+        { "worldPos": [0.3, 3.6, -17.2], "label": "먼나무 8주", "sub": "천근성 수고 과대 · 강전정", "side": "left", "diag": 46, "shelf": 26 },
+        { "worldPos": [5.9, 3.4, -17.8], "label": "조형소나무 · 지중지주 삭제", "sub": "삼각지주목 47조 미철거", "side": "right", "diag": 46, "shelf": 26 }
+      ]
+    },
+    {
+      "id": "WP16",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "bottom",
+      "viewShiftX": 0.12,
+      "viewShiftY": 0.145,
+      "meta": "L02-23 · L02-24 · GRS-GCU 세덤박스 & 바이오유니트 측면 분해",
+      "title": "하중 90kg/㎡ 해법 세덤박스와 바이오유니트 구조",
+      "desc": "동측 세덤 구역에서 떠올린 영구 HDPE 모듈(POP-UNIT 500 · 고정콘 · 15A 점적)과 생분해 코코넛 트레이(바이오유니트)의 측면 적층 구조입니다.",
+      "fact": "최대 관급품목 세덤박스 2,930EA (1억 9,197만 원, 29.2%) — 저관리 오해로 제초·시비 전면 누락",
+      "activeHero": "hero_sedum",
+      "explode": 0.92,
+      "photos": ["p04_sedum_dieback_east", "p04_sedum_sparse_grid"],
+      "camera": { "pos": [31.2, 7.6, 4.4], "target": [19.6, 5.1, -2.5], "duration": 1.7, "arc": 0.6 },
+      "pins": [
+        { "worldPos": [19.3, 6.4, -2.5], "label": "POP-UNIT 500 · 고정콘 · 15A 점적", "sub": "포화 80kg/㎡ · 바이오유니트 병치", "side": "left", "diag": 34, "shelf": 22 }
+      ]
+    },
+    {
+      "id": "WP17",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "bottom",
+      "viewShiftX": 0.15,
+      "viewShiftY": 0.08,
+      "meta": "L02-18 · 환경신기술 제477호 인공습지 순차 적층 (R키 재실행)",
+      "title": "허용하중 270kg/㎡를 지킨 인공습지 8단계 적층 시공",
+      "desc": "방수조(루트가드), KH 개비온 플랜터 31EA, 체크박스, 정수식물이 상부에서 차례로 내려앉고 바닥부터 담수된 뒤 부유매트·관찰데크가 결합됩니다.",
+      "fact": "관찰데크(9㎡)·생태안내판과 함께 조성된 환경신기술 제477호 무천공 습지",
+      "factTone": "teal",
+      "activeHero": "hero_wetland",
+      "wetlandBuildup": true,
+      "explode": 0.0,
+      "photos": ["p05_wetland_obs_deck", "p05_wetland_eco_signboard"],
+      "camera": { "pos": [28.5, 16.5, 19.0], "target": [8.4, 1.5, 8.0], "duration": 1.75, "arc": 0.85 },
+      "pins": [
+        { "worldPos": [8.4, 2.8, 8.0], "label": "환경신기술 제477호 적층 습지", "sub": "루트가드 · KH플랜터 · 부유매트 11EA", "accent": "teal", "side": "left", "diag": 40, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "WP18",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.15,
+      "viewShiftY": -0.05,
+      "meta": "L02-18 · 10년 차 인공습지 생태 현황",
+      "title": "개방수면 상실과 어류 폐사, 온천천 왜가리의 단절",
+      "desc": "준설·예취 관리 중단으로 갈대·억새가 수면 90% 이상을 덮어 유기물 퇴적·산소 고갈이 진행되며 어류 폐사와 왜가리 도래 단절로 이어졌습니다.",
+      "fact": "개방수면 50% 복원(예취·저질 준설)과 체크박스 퇴수·부유매트 재설치로 생태축 회복 가능",
+      "siteDiff": true,
+      "highlightPrefixes": ["wetland_", "diff_site_overgrown_wetland", "fac_deck_obs_", "fac_wetland_eco_signboard"],
+      "photos": ["p05_wetland_basin_stagnant", "p05_wetland_reeds_overgrown"],
+      "camera": { "pos": [26.0, 12.2, 16.5], "target": [8.4, 0.9, 8.0], "duration": 1.5, "arc": 0.65 },
+      "pins": [
+        { "worldPos": [8.4, 1.5, 8.0], "label": "수면 90% 육화 · 어류 폐사", "sub": "유기물 퇴적 · 예취 중단", "side": "left", "diag": 42, "shelf": 26 }
+      ]
+    },
+    {
+      "id": "WP19",
+      "type": "stage3d",
+      "showSatellite": false,
+      "showMacro": false,
+      "captionPos": "top",
+      "viewShiftX": 0.14,
+      "viewShiftY": -0.05,
+      "meta": "종합 진단 및 4대 개선 처방",
+      "title": "시공의 완성은 준공이 아니라 10년 뒤 유지관리까지",
+      "desc": "중앙 맹암거·내음 지피 전환, 시설물 정비·지주목 철거, 세덤 부분 교체·제초, 습지 개방수면 복원 4단계로 해들마당을 되살립니다.",
+      "fact": "다부서 분절 관리 통합 — 연간 배수 점검 · 전정 · 습지 예취 매뉴얼 일원화 제언",
+      "factTone": "teal",
+      "photos": ["p00_completion_2016", "p03_central_lawn_dead_wide"],
+      "camera": { "pos": [76, 52, 10], "target": [-1, 0.6, -3], "duration": 1.85, "arc": 1.0 },
+      "pins": [
+        { "worldPos": [-6.3, 0.8, -7.4], "label": "중앙 맹암거 · 내음 지피 전환", "sub": "배수·잔디 해법", "side": "left", "diag": 44, "shelf": 24 },
+        { "worldPos": [10.6, 1.8, -11.3], "label": "그린커튼 복원 · 데크 재도장", "sub": "시설물 정비", "side": "right", "diag": 42, "shelf": 24 },
+        { "worldPos": [19.3, 0.8, -2.5], "label": "세덤 부분 교체 · 연 2회 제초", "sub": "신기술 유지", "side": "right", "diag": 42, "shelf": 24 },
+        { "worldPos": [8.4, 1.0, 8.0], "label": "습지 개방수면 50% 복원", "sub": "예취·준설·매트", "accent": "teal", "side": "left", "diag": 40, "shelf": 24 }
+      ]
+    },
+    {
+      "id": "END",
+      "type": "ending",
+      "showSatellite": false,
+      "showMacro": false,
+      "viewShiftX": 0.0,
+      "viewShiftY": 0.0,
+      "camera": { "pos": [68, 46, 14], "target": [-1, 0.8, -3], "duration": 1.6, "arc": 0.5 }
+    }
+  ]
+}

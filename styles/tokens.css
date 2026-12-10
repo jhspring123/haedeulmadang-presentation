@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Busan Court 5F Haedeulmadang — Architectural Atlas Design Tokens
+   Option B (Pretendard Modern Studio + JetBrains Mono, 100% Offline WOFF2)
+   A-Modified Palette: Warm Paper Ground + Crisp Ink + Muted Veg + Single Alert
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('../assets/fonts/PretendardVariable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/JetBrainsMono-Variable.woff2') format('woff2-variations');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Surfaces (Archival Drafting Paper) */
+  --bg-atlas:        #F6F5F1;
+  --bg-surface:      #EDEBE4;
+  --bg-panel-tint:   rgba(246, 245, 241, 0.88);
+  --bg-scrim:        rgba(246, 245, 241, 0.94);
+
+  /* Ink & Hierarchy (WCAG AAA / Projector High-Contrast >= 7:1) */
+  --ink-primary:     #14171C;
+  --ink-secondary:   #3F4650;
+  --ink-muted:       #636B76;
+  --hairline:        rgba(20, 23, 28, 0.16);
+  --hairline-strong: rgba(20, 23, 28, 0.34);
+
+  /* Strict 3-Accent Semantic System */
+  --veg-muted:       #4F7252;
+  --water-teal:      #1E7A8C;
+  --alert-orange:    #C8501E;
+  --alert-tint:      rgba(200, 80, 30, 0.10);
+  --teal-tint:       rgba(30, 122, 140, 0.10);
+
+  /* Typography */
+  --font-sans:       'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+  --font-mono:       'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Spacing & Shell */
+  --topbar-h:        52px;
+  --bottombar-h:     54px;
+  --edge-x:          clamp(20px, 2.5vw, 44px);
+
+  /* Emil Kowalski Custom Easing Curves */
+  --ease-out:        cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out:     cubic-bezier(0.77, 0, 0.175, 1);
+}
